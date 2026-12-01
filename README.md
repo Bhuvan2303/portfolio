@@ -40,19 +40,6 @@ This portfolio was built to document my progress as I learn and build practical 
 - Responsive Layout
 - Smooth Hover Animations
 
----
-
-## Current Projects
-
-| Project | Status |
-|---------|--------|
-| Portfolio Website | Completed |
-| OSINT Security Report | In Progress |
-| AI Chatbot | Planned |
-| Docker API | Planned |
-| Cloud Security Audit | Planned |
-| SOC Dashboard | Planned |
-| Python Security Scripts | Planned |
 
 ---
 
